@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payal Panchal | Computer Engineering Student</title>
+<meta name="description" content="Portfolio of Payal Panchal, a Computer Engineering student interested in machine learning, AI and web development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#0d0d0d;--line:#262626;--text:#f2f2f2;--muted:#a3a3a3;--accent:#b4bcff;
+--head:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;--body:"DM Sans","Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.7 var(--body)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{font:700 1.15rem var(--head);text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;overflow-x:auto}
+nav ul a{color:var(--muted);text-decoration:none;font-size:.95rem;white-space:nowrap}
+nav ul a:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:72px 0 80px}
+.hero h1{font:700 clamp(2.6rem,6vw,4.4rem)/1.05 var(--head);letter-spacing:-.02em}
+.hero p.role{margin:18px 0 10px;font:500 1.25rem var(--head);color:var(--accent)}
+.hero p.intro{color:var(--muted);max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;border:1px solid var(--text);text-decoration:none;font-weight:500}
+.btn.fill{background:var(--text);color:#000}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#000}
+.photo{justify-self:center;width:100%;max-width:330px;aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;border:1px solid var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+section{display:grid;grid-template-columns:220px 1fr;gap:40px;padding:64px 0;border-top:1px solid var(--line)}
+section h2{font:700 1.7rem var(--head)}
+.timeline{list-style:none;border-left:2px solid var(--line);padding-left:26px}
+.timeline li{position:relative;padding-bottom:28px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-33px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.timeline h3,.card h3{font:500 1.15rem var(--head)}
+.meta{color:var(--muted);font-size:.95rem}
+.score{display:inline-block;margin-top:6px;padding:2px 12px;border:1px solid var(--line);border-radius:999px;font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{padding:6px 16px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.skillgroup+.skillgroup{margin-top:26px}
+.skillgroup h3{font:500 1rem var(--head);color:var(--muted);margin-bottom:12px}
+.cards{display:grid;gap:18px}
+.card{padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.card p{color:var(--muted);margin-top:6px}
+.card .stack{margin-top:12px;font-size:.9rem;color:var(--accent)}
+.list{list-style:none;display:grid;gap:14px}
+.list li{padding-left:22px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.contact a{display:block;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;word-break:break-word}
+.contact a:hover{color:var(--accent)}
+.contact span{display:block;color:var(--muted);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem;text-align:center}
+@media(max-width:760px){
+ nav{height:auto;padding:12px 0;flex-direction:column;align-items:flex-start;gap:8px}
+ nav ul{gap:16px;width:100%;padding-bottom:4px}
+ html{scroll-padding-top:110px}
+ .hero{grid-template-columns:1fr;padding:44px 0 56px;gap:32px}
+ .photo{order:-1;max-width:240px;justify-self:start}
+ section{grid-template-columns:1fr;gap:22px;padding:48px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav aria-label="Main">
+   <a class="logo" href="#top">Payal Panchal</a>
+   <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="top" class="wrap">
+ <div class="hero">
+  <div>
+   <h1>Payal Panchal</h1>
+   <p class="role">Computer Engineering student</p>
+   <p class="intro">I build AI-powered tools and web applications. Machine learning is what I most want to go deep on.</p>
+   <div class="btns">
+    <a class="btn fill" href="#projects">See my projects</a>
+    <a class="btn" href="#contact">Get in touch</a>
+   </div>
+  </div>
+  <div class="photo"><img src="profile.jpg" alt="Portrait of Payal Panchal" width="675" height="900"></div>
+ </div>
+
+ <section id="about">
+  <h2>About me</h2>
+  <div>
+   <p>I am a Computer Engineering student at Zeal College of Engineering and Research, Pune. I am interested in machine learning and AI, and I enjoy turning ideas into working web applications, with some frontend work along the way.</p>
+   <p style="margin-top:14px">I learn best by building projects and working in teams, and I am looking for opportunities to apply my skills on real problems.</p>
+  </div>
+ </section>
+
+ <section id="education">
+  <h2>Education</h2>
+  <ul class="timeline">
+   <li>
+    <h3>B.Tech, Computer Engineering</h3>
+    <p class="meta">Zeal College of Engineering and Research, Pune</p>
+    <span class="score">First year completed 2026 · CGPA 8.00</span>
+   </li>
+   <li>
+    <h3>Higher Secondary (HSC)</h3>
+    <p class="meta">Sir Parshuram Bhau College · HSC Board · 2024</p>
+    <span class="score">78.17%</span>
+   </li>
+   <li>
+    <h3>Secondary (SSC)</h3>
+    <p class="meta">Paradise English Medium School · SSC Board · 2022</p>
+    <span class="score">88.00%</span>
+   </li>
+  </ul>
+ </section>
+
+ <section id="skills">
+  <h2>Skills</h2>
+  <div>
+   <div class="skillgroup">
+    <h3>Programming</h3>
+    <ul class="tags"><li>Python</li><li>C++</li><li>C</li><li>Java</li><li>SQL</li></ul>
+   </div>
+   <div class="skillgroup">
+    <h3>Web</h3>
+    <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+   </div>
+   <div class="skillgroup">
+    <h3>Soft skills</h3>
+    <ul class="tags"><li>Teamwork</li><li>Adaptability</li></ul>
+   </div>
+  </div>
+ </section>
+
+ <section id="projects">
+  <h2>Projects and internship</h2>
+  <div class="cards">
+   <article class="card">
+    <h3>Fashion Chatbot</h3>
+    <p>An AI chatbot built into a fashion app to handle customer service questions.</p>
+    <p class="stack">Python · AI</p>
+   </article>
+   <article class="card">
+    <h3>LandLink</h3>
+    <p>A website that lets people browse and choose land from home.</p>
+    <p class="stack">Web application</p>
+   </article>
+   <article class="card">
+    <h3>VaniGuard</h3>
+    <p>An app that detects fake, AI-generated voices.</p>
+    <p class="stack">Machine learning · AI</p>
+   </article>
+   <article class="card">
+    <h3>In-house internship</h3>
+    <p>Completed an internship through my college.</p>
+   </article>
+  </div>
+ </section>
+
+ <section id="achievements">
+  <h2>Certifications and achievements</h2>
+  <ul class="list">
+   <li>Selected in the Smart India Hackathon (SIH)</li>
+   <li>Participated in Avishkar</li>
+   <li>Participated in Prompt War</li>
+   <li>Attended AWS and DevDays events</li>
+  </ul>
+ </section>
+
+ <section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+   <a href="mailto:payalpanchal1502@gmail.com"><span>Email</span>payalpanchal1502@gmail.com</a>
+   <a href="https://www.linkedin.com/in/payal-panchal-3098bb366" target="_blank" rel="noopener"><span>LinkedIn</span>linkedin.com/in/payal-panchal-3098bb366</a>
+   <a href="https://github.com/payalpanchal1502-boop" target="_blank" rel="noopener"><span>GitHub</span>github.com/payalpanchal1502-boop</a>
+  </div>
+ </section>
+</main>
+
+<footer>© 2026 Payal Panchal</footer>
+</body>
+</html>
